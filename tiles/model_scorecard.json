@@ -25,7 +25,7 @@
   "r2_log": 0.7726,
   "median_abs_err_pct": 6.85,
   "mean_abs_err_pct": 8.69,
-  "scored_active": 1890,
+  "scored_active": 1883,
   "ppsf_factor": {
    "<150": 1.536,
    "150-190": 0.926,
@@ -56,7 +56,7 @@
     "r2_log": 0.7726,
     "median_abs_err_pct": 6.85,
     "mean_abs_err_pct": 8.69,
-    "scored_active": 1674,
+    "scored_active": 1666,
     "ppsf_factor": {
      "<150": 1.536,
      "150-190": 0.926,
@@ -84,7 +84,7 @@
     "r2_log": 0.2307,
     "median_abs_err_pct": 6.31,
     "mean_abs_err_pct": 7.47,
-    "scored_active": 216,
+    "scored_active": 217,
     "ppsf_factor": {
      "150-190": 1.016,
      "190-240": 1.015,
@@ -104,5 +104,5 @@
    }
   }
  },
- "written": "2026-11-30 09:50"
+ "written": "2026-11-30 12:31"
 }
