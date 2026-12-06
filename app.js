@@ -2,7 +2,7 @@
 "use strict";
 
 const GLENN = [-81.8622, 41.4155];
-const BUILD = "e6a29aa819";  // replaced with the publish timestamp by publish.sh
+const BUILD = "0eb7fb07e1";  // replaced with the publish timestamp by publish.sh
 // dev-mode cache buster: browsers heuristically cache fetch() results even
 // across hard reloads; a unique query forces fresh data on every local load
 const DEVQ = BUILD === "dev" ? "?t=" + Date.now() : "";
@@ -841,9 +841,9 @@ map.on("load", async () => {
       `data as of ${m.updated} · ${m.listings.toLocaleString()} listings · ${m.sold.toLocaleString()} recent sales`
       + ` · build ${BUILD} · trend ${window.__trendCount ?? 0} areas`;
   }).catch(() => {});
-  Promise.all(["model_scorecard", "outcomes_model"].map(n =>
+  Promise.all(["model_scorecard", "outcomes_model", "outcomes_status"].map(n =>
     fetch(tile(n + ".json")).then(r => r.ok ? r.json() : null).catch(() => null)))
-    .then(([c, o]) => modelCard(c, o));
+    .then(([c, o, status]) => modelCard(c, o, status));
   buildPanel();
   applyOverlays();
   applyMetric();
@@ -1189,9 +1189,9 @@ function segLabel(seg) {
    against real sales (p23). The backtest numbers are the ones that matter:
    bias_pct is what quietly invalidates the tool, since a biased model still
    looks precise. */
-function modelCard(d, o) {
+function modelCard(d, o, status) {
   const el = $("model-card");
-  if (!el || (!d && !o)) return;
+  if (!el || (!d && !o && !status)) return;
   d = d ?? {};
   const m = d.model ?? {}, c = d.scorecard ?? {};
   const seg = segLabel(m.segment);
@@ -1217,6 +1217,15 @@ function modelCard(d, o) {
     parts.push(g);
   } else {
     parts.push(`backtest: <i>${c.status ?? "no graded sales yet"}</i> — scored listings need weeks to close before the model's calls can be graded`);
+  }
+  // Surface failed refreshes even while the latest listings keep publishing.
+  if (status?.state === "failed")
+    parts.push(`<b style="color:${VALUE_OVER}">Outcome refresh failed; displayed predictions are from the last successful run.</b>`);
+  if (o?.asof) {
+    const stamp = o.generated_at ?? o.asof.replace(" ", "T");
+    const stale = Date.now() - Date.parse(stamp) > 48 * 3600 * 1000
+      || (o.snapshot_asof && Date.now() - Date.parse(o.snapshot_asof.replace(" ", "T")) > 48 * 3600 * 1000);
+    parts.push(`Outcome predictions updated ${o.asof}${stale ? ` · <b style="color:${VALUE_OVER}">STALE — over 48 hours old</b>` : ""}`);
   }
   // p26 outcome models: what happens next given the asking price
   if (o && o.sale_to_list) {
