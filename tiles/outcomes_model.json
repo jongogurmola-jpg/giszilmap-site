@@ -1,40 +1,40 @@
 {
-  "asof": "2026-12-11 00:40:00",
+  "asof": "2026-12-11 06:36:00",
   "horizon_days": 7,
-  "scored_active": 6676,
+  "scored_active": 6680,
   "training_window_days": 90,
   "snapshot_asof": "2026-12-11 00:00:00",
-  "generated_at": "2026-12-11T08:40:09.751254+00:00",
+  "generated_at": "2026-12-11T14:36:46.083220+00:00",
   "sale_to_list": {
-    "n_train": 4291,
-    "n_test": 813,
-    "mae_model_pp": 3.71,
-    "mae_dom_only_pp": 3.93,
-    "mae_predict_median_pp": 4.18,
-    "auc_sells_above_asking": 0.808,
-    "auc_dom_only": 0.752,
-    "auc_day_one_no_timing": 0.66,
-    "band_coverage_raw": 0.522,
-    "band_widened_by_pp": 0.61,
+    "n_train": 4252,
+    "n_test": 798,
+    "mae_model_pp": 3.63,
+    "mae_dom_only_pp": 3.86,
+    "mae_predict_median_pp": 4.12,
+    "auc_sells_above_asking": 0.815,
+    "auc_dom_only": 0.759,
+    "auc_day_one_no_timing": 0.67,
+    "band_coverage_raw": 0.541,
+    "band_widened_by_pp": 0.38,
     "band_coverage_widened": 0.6
   },
   "p_cut": {
     "listing_days": 627518,
     "listings": 17658,
     "base_rate": 0.1142,
-    "auc": 0.676,
+    "auc": 0.678,
     "auc_dom_only": 0.615,
     "brier": 0.0971,
     "brier_base_rate": 0.1012,
     "rate_in_top_decile": 0.241,
     "calibration": [
       [
-        0.036,
+        0.035,
         0.037
       ],
       [
         0.073,
-        0.072
+        0.071
       ],
       [
         0.105,
@@ -45,7 +45,7 @@
         0.144
       ],
       [
-        0.217,
+        0.216,
         0.213
       ]
     ]
@@ -58,7 +58,7 @@
     "auc_dom_only": 0.677,
     "brier": 0.0764,
     "brier_base_rate": 0.0829,
-    "rate_in_top_decile": 0.282,
+    "rate_in_top_decile": 0.284,
     "calibration": [
       [
         0.019,
@@ -66,19 +66,19 @@
       ],
       [
         0.046,
-        0.043
+        0.044
       ],
       [
-        0.076,
-        0.069
+        0.075,
+        0.068
       ],
       [
-        0.117,
+        0.118,
         0.107
       ],
       [
         0.24,
-        0.22
+        0.221
       ]
     ]
   }
