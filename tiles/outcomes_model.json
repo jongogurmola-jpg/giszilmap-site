@@ -1,72 +1,72 @@
 {
-  "asof": "2026-12-11 12:50:00",
+  "asof": "2026-12-11 18:39:00",
   "horizon_days": 7,
-  "scored_active": 6709,
+  "scored_active": 6736,
   "training_window_days": 90,
   "snapshot_asof": "2026-12-11 00:00:00",
-  "generated_at": "2026-12-11T20:50:13.140562+00:00",
+  "generated_at": "2026-12-12T02:39:11.728273+00:00",
   "sale_to_list": {
-    "n_train": 4251,
+    "n_train": 4250,
     "n_test": 798,
-    "mae_model_pp": 3.64,
-    "mae_dom_only_pp": 3.85,
+    "mae_model_pp": 3.67,
+    "mae_dom_only_pp": 3.86,
     "mae_predict_median_pp": 4.12,
-    "auc_sells_above_asking": 0.808,
+    "auc_sells_above_asking": 0.802,
     "auc_dom_only": 0.76,
-    "auc_day_one_no_timing": 0.685,
-    "band_coverage_raw": 0.524,
-    "band_widened_by_pp": 0.44,
+    "auc_day_one_no_timing": 0.666,
+    "band_coverage_raw": 0.528,
+    "band_widened_by_pp": 0.4,
     "band_coverage_widened": 0.6
   },
   "p_cut": {
-    "listing_days": 627518,
-    "listings": 17658,
-    "base_rate": 0.1143,
-    "auc": 0.677,
+    "listing_days": 627517,
+    "listings": 17657,
+    "base_rate": 0.1144,
+    "auc": 0.678,
     "auc_dom_only": 0.614,
     "brier": 0.0971,
-    "brier_base_rate": 0.1012,
-    "rate_in_top_decile": 0.239,
+    "brier_base_rate": 0.1013,
+    "rate_in_top_decile": 0.24,
     "calibration": [
       [
         0.036,
-        0.036
+        0.037
       ],
       [
         0.073,
-        0.073
+        0.071
       ],
       [
         0.105,
         0.106
       ],
       [
-        0.144,
-        0.145
+        0.145,
+        0.144
       ],
       [
-        0.216,
-        0.213
+        0.217,
+        0.214
       ]
     ]
   },
   "p_contract": {
-    "listing_days": 627518,
-    "listings": 17658,
+    "listing_days": 627517,
+    "listings": 17657,
     "base_rate": 0.0913,
-    "auc": 0.743,
+    "auc": 0.742,
     "auc_dom_only": 0.677,
-    "brier": 0.0764,
-    "brier_base_rate": 0.0829,
-    "rate_in_top_decile": 0.284,
+    "brier": 0.0766,
+    "brier_base_rate": 0.083,
+    "rate_in_top_decile": 0.283,
     "calibration": [
       [
         0.019,
         0.016
       ],
       [
-        0.045,
-        0.044
+        0.046,
+        0.045
       ],
       [
         0.075,
@@ -74,11 +74,11 @@
       ],
       [
         0.117,
-        0.107
+        0.109
       ],
       [
-        0.239,
-        0.221
+        0.241,
+        0.218
       ]
     ]
   }
