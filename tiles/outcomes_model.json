@@ -1,21 +1,21 @@
 {
-  "asof": "2026-12-13 00:42:00",
+  "asof": "2026-12-13 06:35:00",
   "horizon_days": 7,
-  "scored_active": 6661,
+  "scored_active": 6663,
   "training_window_days": 90,
   "snapshot_asof": "2026-12-13 00:00:00",
-  "generated_at": "2026-12-13T08:42:03.390590+00:00",
+  "generated_at": "2026-12-13T14:35:50.136937+00:00",
   "sale_to_list": {
-    "n_train": 4285,
-    "n_test": 814,
-    "mae_model_pp": 3.73,
-    "mae_dom_only_pp": 3.93,
-    "mae_predict_median_pp": 4.19,
-    "auc_sells_above_asking": 0.8,
-    "auc_dom_only": 0.755,
-    "auc_day_one_no_timing": 0.665,
-    "band_coverage_raw": 0.534,
-    "band_widened_by_pp": 0.5,
+    "n_train": 4246,
+    "n_test": 798,
+    "mae_model_pp": 3.64,
+    "mae_dom_only_pp": 3.85,
+    "mae_predict_median_pp": 4.12,
+    "auc_sells_above_asking": 0.812,
+    "auc_dom_only": 0.764,
+    "auc_day_one_no_timing": 0.655,
+    "band_coverage_raw": 0.533,
+    "band_widened_by_pp": 0.37,
     "band_coverage_widened": 0.6
   },
   "p_cut": {
@@ -26,27 +26,27 @@
     "auc_dom_only": 0.614,
     "brier": 0.0967,
     "brier_base_rate": 0.1007,
-    "rate_in_top_decile": 0.238,
+    "rate_in_top_decile": 0.24,
     "calibration": [
       [
         0.036,
-        0.035
+        0.037
       ],
       [
         0.073,
-        0.073
+        0.069
       ],
       [
         0.104,
-        0.104
+        0.106
       ],
       [
         0.143,
-        0.144
+        0.146
       ],
       [
         0.214,
-        0.211
+        0.21
       ]
     ]
   },
@@ -58,7 +58,7 @@
     "auc_dom_only": 0.677,
     "brier": 0.0763,
     "brier_base_rate": 0.0826,
-    "rate_in_top_decile": 0.281,
+    "rate_in_top_decile": 0.278,
     "calibration": [
       [
         0.019,
@@ -66,15 +66,15 @@
       ],
       [
         0.046,
-        0.043
+        0.044
       ],
       [
         0.075,
-        0.068
+        0.069
       ],
       [
         0.116,
-        0.108
+        0.107
       ],
       [
         0.239,
