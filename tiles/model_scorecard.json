@@ -9,100 +9,100 @@
   "median_lead_days": 39,
   "first_sale": "2026-09-24",
   "last_sale": "2026-12-12",
-  "auc_above_asking": 0.589,
+  "auc_above_asking": 0.603,
   "auc_n": 991,
   "auc_base_rate": 0.271,
-  "called_cheap_sold_vs_ask_pct": -1.05,
-  "called_dear_sold_vs_ask_pct": -2.69,
-  "signal_spread_pp": 1.64,
-  "holdout_median_err_pct": 6.85,
-  "live_vs_holdout_ratio": 1.11,
+  "called_cheap_sold_vs_ask_pct": -0.33,
+  "called_dear_sold_vs_ask_pct": -2.73,
+  "signal_spread_pp": 2.4,
+  "holdout_median_err_pct": 6.57,
+  "live_vs_holdout_ratio": 1.16,
   "status": "ok",
   "mode": "live log"
  },
  "model": {
-  "trained_on": 2952,
-  "r2_log": 0.7709,
-  "median_abs_err_pct": 6.85,
-  "mean_abs_err_pct": 8.71,
-  "scored_active": 1841,
+  "trained_on": 2959,
+  "r2_log": 0.7684,
+  "median_abs_err_pct": 6.57,
+  "mean_abs_err_pct": 8.72,
+  "scored_active": 1832,
   "ppsf_factor": {
-   "<150": 1.344,
-   "150-190": 0.903,
-   "190-240": 0.91,
-   "240+": 1.371
+   "<150": 1.609,
+   "150-190": 0.892,
+   "190-240": 0.914,
+   "240+": 1.451
   },
   "era_floor_pct": {
-   "<1920": 7.12,
-   "1920-49": 7.08,
-   "1950-79": 6.89,
-   "1980-2009": 6.41,
-   "2010+": 6.91
+   "<1920": 7.29,
+   "1920-49": 6.5,
+   "1950-79": 6.77,
+   "1980-2009": 6.11,
+   "2010+": 6.54
   },
-  "era_Q_over_df": 2.23,
-  "city_Q_over_df": 1.33,
+  "era_Q_over_df": 3.43,
+  "city_Q_over_df": 1.59,
   "city_factor_range": [
-   0.853,
-   1.157
+   0.74,
+   1.21
   ],
   "segment": "ppsf:120-300,price:250000-600000",
-  "asking_premium_pct": 2.0,
+  "asking_premium_pct": 1.8,
   "ptype": "single",
   "tiers": {
    "core": {
     "train": "ppsf:120-300,price:250000-600000",
     "score": "ppsf:120-300,price:250000-600000",
-    "trained_on": 2952,
-    "r2_log": 0.7709,
-    "median_abs_err_pct": 6.85,
-    "mean_abs_err_pct": 8.71,
-    "scored_active": 1636,
+    "trained_on": 2959,
+    "r2_log": 0.7684,
+    "median_abs_err_pct": 6.57,
+    "mean_abs_err_pct": 8.72,
+    "scored_active": 1628,
     "ppsf_factor": {
-     "<150": 1.344,
-     "150-190": 0.903,
-     "190-240": 0.91,
-     "240+": 1.371
+     "<150": 1.609,
+     "150-190": 0.892,
+     "190-240": 0.914,
+     "240+": 1.451
     },
     "era_floor_pct": {
-     "<1920": 7.12,
-     "1920-49": 7.08,
-     "1950-79": 6.89,
-     "1980-2009": 6.41,
-     "2010+": 6.91
+     "<1920": 7.29,
+     "1920-49": 6.5,
+     "1950-79": 6.77,
+     "1980-2009": 6.11,
+     "2010+": 6.54
     },
-    "era_Q_over_df": 2.23,
-    "city_Q_over_df": 1.33,
+    "era_Q_over_df": 3.43,
+    "city_Q_over_df": 1.59,
     "city_factor_range": [
-     0.853,
-     1.157
+     0.74,
+     1.21
     ]
    },
    "upper": {
     "train": "ppsf:120-350,price:550000-800000",
     "score": "ppsf:120-350,price:600001-800000",
-    "trained_on": 521,
-    "r2_log": 0.2461,
-    "median_abs_err_pct": 5.76,
-    "mean_abs_err_pct": 7.07,
-    "scored_active": 205,
+    "trained_on": 522,
+    "r2_log": 0.3152,
+    "median_abs_err_pct": 5.74,
+    "mean_abs_err_pct": 6.71,
+    "scored_active": 204,
     "ppsf_factor": {
-     "150-190": 1.0,
-     "190-240": 1.0,
-     "240+": 1.0
+     "150-190": 0.936,
+     "190-240": 1.013,
+     "240+": 1.065
     },
     "era_floor_pct": {
-     "1950-79": 6.05,
-     "1980-2009": 5.76,
-     "2010+": 4.4
+     "1950-79": 6.2,
+     "1980-2009": 5.86,
+     "2010+": 4.75
     },
-    "era_Q_over_df": 3.51,
-    "city_Q_over_df": 0.85,
+    "era_Q_over_df": 2.97,
+    "city_Q_over_df": 1.04,
     "city_factor_range": [
-     1.0,
-     1.0
+     0.985,
+     1.038
     ]
    }
   }
  },
- "written": "2026-12-12 18:33"
+ "written": "2026-12-13 00:37"
 }
